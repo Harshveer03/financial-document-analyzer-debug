@@ -1,0 +1,24 @@
+# Core Framework
+crewai==0.130.0
+crewai-tools==0.47.1
+
+# Web Framework & Server
+fastapi==0.110.3
+uvicorn[standard]>=0.30.0
+websockets>=12.0
+
+# PDF Processing
+langchain-community>=0.3.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Core Dependencies (required by crewai and langchain)
+langchain-core>=0.3.0
+langsmith>=0.3.18,<0.4.0
+protobuf>=5.0
+pydantic>=2.0.0
+
+# Note: Additional dependencies like click, Jinja2, jsonschema, numpy, 
+# oauthlib, onnxruntime, openai, pandas, pillow will be automatically 
+# installed as transitive dependencies of the packages above.
